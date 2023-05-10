@@ -1,6 +1,6 @@
 ## Setup IntelliJ Idea On Mac for Intel & ARM Chips
 
-This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820                 
+**This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820**              
 > 
 Download here to get started: [Installer for Minecraft Client](https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2820/forge-1.12.2-14.23.5.2820-installer.jar)
 and
@@ -13,7 +13,7 @@ Step up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - m
 
 ## Setup IntelliJ Idea On Windows for Intel & ARM Chips
 
-This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820                 
+**This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820**                 
 
 > 
 Download here to get started: [Installer for Minecraft Client](https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2820/forge-1.12.2-14.23.5.2820-installer.jar)
