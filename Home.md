@@ -7,7 +7,7 @@ My page will provide behind-the-scenes work such as beta builds and I have added
 ***
 **Links**
 
-[Discord] (https://discord.gg/3yeea4F2Cs)
+[Discord](https://discord.gg/3yeea4F2Cs)
 
 [Making a custom Sign Pack](https://github.com/CSX8600/trafficcontrol/wiki/Making-a-Custom-Sign-Pack)
 
