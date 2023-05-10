@@ -1,2 +1,2 @@
-## Editing Setup IntelliJ Idea On Mac
+## Setup IntelliJ Idea On Mac
 
