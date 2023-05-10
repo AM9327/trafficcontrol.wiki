@@ -1,4 +1,4 @@
-## Setup IntelliJ Idea On Mac Intel & ARM Chips
+## Setup IntelliJ Idea On Mac for Intel & ARM Chips
 
 This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820                 
 > 
@@ -11,7 +11,7 @@ Step up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - m
 
 
 
-## Setup IntelliJ Idea On Windows
+## Setup IntelliJ Idea On Windows for Intel & ARM Chips
 
 This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820                 
 
