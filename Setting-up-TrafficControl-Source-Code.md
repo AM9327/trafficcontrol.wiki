@@ -9,7 +9,7 @@ and
 
 Step up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - macOS (dmg)](https://download.jetbrains.com/idea/ideaIC-2020.2.4.dmg) will work! This is because they stopped supporting Gradel and Minecraft 1.12.2 for newer versions of IntelliJ. Also, this version does not have native ARM support but still works completely fine!
 
-
+***
 
 ## Setup IntelliJ Idea On Windows for Intel & ARM Chips
 
