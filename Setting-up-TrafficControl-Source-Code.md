@@ -36,19 +36,37 @@ export JAVA_HOME=$(/usr/libexec/java_home -v 1.8.0)
 jenv enable-plugin export
 jenv enable-plugin maven
 ```
-Press control(^) + X, then press Y to save and exit. After that type `java -version` to confirm that it is Java 8 `openjdk version "1.8.0_372"` or a similar Java JDK 8 build.
+Press control(^) + X, then press Y to save and exit. After that type `java -version`, and you can do `echo $JAVA_HOME` to see the install location. This will check whether Java 8 `openjdk version "1.8.0_372"` or a similar Java JDK 8 build is installed correctly. 
 ```
+echo $JAVA_HOME
 java -version
 ```
 
-**Step 4.** Once you have downloaded the `forge-1.12.2-14.23.5.2820-mdk.zip` should be in your downloads folder (Macintosh HD -> Users -> {MacUserName} -> Downloads) for the version that you plan on using. Right-click the folder and rename it to something more recognizable (Example: TrafficControl-1.0.0). In your Finder, right-click the file name you renamed and open it in the 
-terminal.
+**Step 4.** Once you have downloaded the `forge-1.12.2-14.23.5.2820-mdk.zip` should be in your downloads folder for the version that you plan on using. Right-click the folder and rename it to something more recognizable (Example: TrafficControl-1.0.0). Also, if you do not like where the current location is for your Dev folder, then feel free to move it now. In your Finder, right-click the file name you renamed and open it in the terminal. 
 <img width="1094" alt="Screenshot 2023-05-10 at 7 15 39 PM" src="https://github.com/AM9327/trafficcontrol/assets/44816711/e7f86798-af04-4887-8e93-7782a6d86bfa">
 
 In this case, we will use the same directory where your "gradlew" file is located. In terminal type: `./gradlew build`
 After that, it'll set up the Workspace. Or you can import build.gradle as a gradle project instead. 
 
+**Step 5.** Setting up PAT (Personal Access Token) for your dependencies. If you did not know TrafficControl requires a few mods. 
+1. Go to your GitHub account's Settings page.
+2. Click on Developer settings in the sidebar, then click on Personal access tokens.
+3. You can use either Fine-grained tokens (Beta) or Tokens (classic) to create a personal access token. Fine-grained tokens (Beta) offer more granular permissions and control over your access token, while Tokens (classic) are the original way to create personal access tokens. It's up to your preference which one to use, but I recommend using Fine-grained tokens (Beta) if it's available. Once you decide which one, click the "Generate new token button".
+4. Give your token a descriptive name and choose the desired permissions. You need to make permission at least "read:packages" under "repository access" for it to work. The Token name is a label for your personal access token, so you can give it any name you want that will help you identify it later. For example, you could name it "Maven access token for Traffic Control Mod" or something similar.
+5. Click on Generate token.
+6. The generated token will be displayed on the next page. Be sure to copy it, as you won't be able to see it again.
+Once you have generated the token, you can use it as your maven password in your gradle.properties file.
 
+Note that you should treat your PAT with the same level of security as your password, as it provides access to your GitHub account and repositories. Also, you should never share this token with anyone else!
+
+There should be a folder called .gradle in your Finder Home main directory. (Macintosh HD -> Users -> {MacUserName} aka Home)
+In that folder, create a file called gradle.properties. 
+Then you'll do this:
+```
+mavenUser=[github username]
+mavenPassword=[github PAT]
+```
+Save the file and copy and paste it into your Dev folder too. Just play it safe.
 ***
 
 ## Setup IntelliJ Idea On Windows for x64 & ARM Chips
