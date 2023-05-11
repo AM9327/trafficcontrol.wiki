@@ -67,6 +67,9 @@ mavenUser=[github username]
 mavenPassword=[github PAT]
 ```
 Save the file and copy and paste it into your Dev folder too.
+
+**Step 5** You'll need to make a libs folder in your working directory and put the required .jars in it for `TrackAPI`, `Universal Mod Core` `Immersive Railroading` Except for OpenComputers, which will download automatically due to the build.gradle file, which is covered by PAT. We will cover all the dependencies in the future, so you do not need to add them later in the line.
+
 ***
 
 ## Setup IntelliJ Idea On Windows for x64 & ARM Chips
