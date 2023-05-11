@@ -7,16 +7,48 @@ and
 [MDK for IntelliJ Client](https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2820/forge-1.12.2-14.23.5.2820-mdk.zip)
 >
 
-**Step 2.** Set up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - macOS (dmg)](https://download.jetbrains.com/idea/ideaIC-2020.2.4.dmg) will work! This is because they stopped supporting Gradel and Minecraft 1.12.2 for newer versions of IntelliJ. Also, this version does not have native ARM support but still works completely fine!
+**Step 2.** Set up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - macOS (dmg)](https://download.jetbrains.com/idea/ideaIC-2020.2.4.dmg) will work! This is because they stopped supporting Gradel and Minecraft 1.12.2 for newer versions of IntelliJ. Also, this version does not have native ARM support but still works completely fine! What happens if I use a newer version of IntelliJ? Then you'll get Gradel Error when building the 1.12 project.
 
-**Step 3.** Once you have downloaded the `forge-1.12.2-14.23.5.2820-mdk.zip` should be in your downloads folder (Macintosh HD -> Users -> {MacUserName} -> Downloads) for the version that you plan on using. Right-click the folder and rename it to something more recognizable (Example: TrafficControl-1.0.0). In your Finder, right-click the file name you renamed and open it in the 
+**Step 3.** Setting up Java Open JDK. First, you must be running Java 8; any newer version, such as 17, will not work for an older version of Minecraft. If you already have a newer version of Java installed on your Mac, you can switch versions without uninstalling it. First, check what version you have by typing `java -version` in the Terminal to see if the current version is running.
+```
+java -version
+```
+To see all the Java(s) currently installed on your computer, you can check by typing `/usr/libexec/java_home -V` in Terminal. If you do not have a similar version, such as `openjdk version "1.8.0_372"` you'll have to download Open JDK 8 for macOS x64. ARM is unavailable, but it will run just fine once again! [Link](https://adoptium.net/temurin/archive/?version=8)
+```
+/usr/libexec/java_home -V
+``` 
+If you need Java 8, go ahead and install it, it is a pretty simple setup. Next, we need to pick Java 8 to be the default version on MacOS and then type in Terminal: (**Note Version May Very** Example: `1.8.0_372`)
+```
+export JAVA_HOME=`/usr/libexec/java_home -v 1.8.0_372`  
+```
+Or you can specify just the major version, like:
+```
+export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
+```
+If you ever are having issues or want to play it safe to getting your Java version to switch, you can also do this extra step:
+```
+nano ~/.zshrc
+```
+Then add these lines
+```
+export JAVA_HOME=$(/usr/libexec/java_home -v 1.8.0)
+
+jenv enable-plugin export
+jenv enable-plugin maven
+```
+Press control(^) + X, then press Y to save and exit. After that type `java -version` to confirm that it is Java 8 `openjdk version "1.8.0_372"` or a similar Java JDK 8 build.
+```
+java -version
+```
+
+**Step 4.** Once you have downloaded the `forge-1.12.2-14.23.5.2820-mdk.zip` should be in your downloads folder (Macintosh HD -> Users -> {MacUserName} -> Downloads) for the version that you plan on using. Right-click the folder and rename it to something more recognizable (Example: TrafficControl-1.0.0). In your Finder, right-click the file name you renamed and open it in the 
 terminal.
 <img width="1094" alt="Screenshot 2023-05-10 at 7 15 39 PM" src="https://github.com/AM9327/trafficcontrol/assets/44816711/e7f86798-af04-4887-8e93-7782a6d86bfa">
 
 In this case, we will use the same directory where your "gradlew" file is located. In terminal type: `./gradlew build`
-After that, it'll set up the Workspace.
+After that, it'll set up the Workspace. Or you can import build.gradle as a gradle project instead. 
 
-**Step 4.** Setting up Java JDK.
+
 ***
 
 ## Setup IntelliJ Idea On Windows for x64 & ARM Chips
