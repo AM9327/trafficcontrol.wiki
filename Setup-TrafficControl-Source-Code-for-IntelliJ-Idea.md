@@ -1,4 +1,4 @@
-## Setup IntelliJ Idea On Mac for Intel & ARM Chips
+## Steps to follow on Mac for Intel & ARM Chips
 
 **This Wiki will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820**              
 > 
