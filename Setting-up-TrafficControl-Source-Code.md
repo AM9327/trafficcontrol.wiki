@@ -9,7 +9,7 @@ and
 
 **Step 2.** Set up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - macOS (dmg)](https://download.jetbrains.com/idea/ideaIC-2020.2.4.dmg) will work! This is because they stopped supporting Gradel and Minecraft 1.12.2 for newer versions of IntelliJ. Also, this version does not have native ARM support but still works completely fine! What happens if I use a newer version of IntelliJ? Then you'll get Gradel Error when building the 1.12 project.
 
-**Step 3.** Setting up Java Open JDK. First, you must be running Java 8; any newer version, such as 17, will not work for an older version of Minecraft. If you already have a newer version of Java installed on your Mac, you can switch versions without uninstalling it. First, check what version you have by typing `java -version` in the Terminal to see if the current version is running.
+**Step 3.** Setting up Java Open JDK. First, you must be running Java 8; any newer version, such as 17, will not work for an older version of Minecraft on version 1.15 and below. If you already have a newer version of Java installed on your Mac, you can switch versions without uninstalling it. First, check your version by typing `java -version` in the Terminal to see what current version is running.
 ```
 java -version
 ```
@@ -17,7 +17,7 @@ To see all the Java(s) currently installed on your computer, you can check by ty
 ```
 /usr/libexec/java_home -V
 ``` 
-If you need Java 8, go ahead and install it, it is a pretty simple setup. Next, we need to pick Java 8 to be the default version on MacOS and then type in Terminal: (**Note Version May Very** Example: `1.8.0_372`)
+If you need Java 8, go ahead and install it, it is a pretty simple setup. Next, we need to pick Java 8 to be the default version on MacOS and then type it in Terminal: (**Note Version May Very** Example: `1.8.0_372`)
 ```
 export JAVA_HOME=`/usr/libexec/java_home -v 1.8.0_372`  
 ```
@@ -25,11 +25,11 @@ Or you can specify just the major version, like:
 ```
 export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
 ```
-If you ever are having issues or want to play it safe to getting your Java version to switch, you can also do this extra step:
+If you are ever having issues or want to play it safe to get your Java version to switch, you can also do this extra step:
 ```
 nano ~/.zshrc
 ```
-Then add these lines
+Then add these lines:
 ```
 export JAVA_HOME=$(/usr/libexec/java_home -v 1.8.0)
 
