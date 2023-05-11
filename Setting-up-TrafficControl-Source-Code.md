@@ -66,7 +66,7 @@ Then you'll do this:
 mavenUser=[github username]
 mavenPassword=[github PAT]
 ```
-Save the file and copy and paste it into your Dev folder too. Just play it safe.
+Save the file and copy and paste it into your Dev folder too.
 ***
 
 ## Setup IntelliJ Idea On Windows for x64 & ARM Chips
