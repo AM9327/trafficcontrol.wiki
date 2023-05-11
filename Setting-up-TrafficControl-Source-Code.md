@@ -9,9 +9,10 @@ and
 
 Step up IntelliJ IDEA Community Edition; keep in mind only version [2020.2.4 - macOS (dmg)](https://download.jetbrains.com/idea/ideaIC-2020.2.4.dmg) will work! This is because they stopped supporting Gradel and Minecraft 1.12.2 for newer versions of IntelliJ. Also, this version does not have native ARM support but still works completely fine!
 
-Once you have downloaded the `forge-1.12.2-14.23.5.2820-mdk.zip` should be in your downloads folder (Macintosh HD -> Users -> <username> -> Downloads) for the version that you plan on using, go to the same directory as your "gradlew" file, right-click the file and rename it to something more recognizable (Example: TrafficControl-1.0.0). In your Finder, right-click the name of the file you renamed and open it in the 
-<img width="891" alt="Screenshot 2023-05-10 at 7 10 03 PM" src="https://github.com/AM9327/trafficcontrol/assets/44816711/a0aed239-3a3e-4dc0-9a0b-94c99e7f764f">
-terminal.
+Once you have downloaded the `forge-1.12.2-14.23.5.2820-mdk.zip` should be in your downloads folder (Macintosh HD -> Users -> <username> -> Downloads) for the version that you plan on using, go to the same directory as your "gradlew" file, right-click the file and rename it to something more recognizable (Example: TrafficControl-1.0.0). In your Finder, right-click the file name you renamed and open it in the 
+terminal. 
+<img width="1094" alt="Screenshot 2023-05-10 at 7 15 39 PM" src="https://github.com/AM9327/trafficcontrol/assets/44816711/e7f86798-af04-4887-8e93-7782a6d86bfa">
+
 
 Type:
 
