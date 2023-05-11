@@ -19,7 +19,7 @@ After that, it'll set up the Workspace.
 **Step 4.** Setting up Java JDK.
 ***
 
-## Setup IntelliJ Idea On Windows for Intel, AMD & ARM Chips
+## Setup IntelliJ Idea On Windows for x64 & ARM Chips
 
 **This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820**                 
 
