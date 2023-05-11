@@ -72,7 +72,7 @@ Save the file and copy and paste it into your Dev folder too.
 
 ***
 
-## Setup IntelliJ Idea On Windows for x64 & ARM Chips
+## Steps to follow on Windows for x64 & ARM Chips
 
 **This WiKI will only work for Minecraft Forge 1.12.2 Version: 14.23.5.2820**                 
 
